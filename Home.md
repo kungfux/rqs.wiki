@@ -4,7 +4,7 @@
 
 * [General information](https://github.com/kungfux/rqs/wiki/General-Information)
 * [Implementations](https://github.com/kungfux/rqs/wiki/Implementations)
-* Repository structure
+* [Repository structure](https://github.com/kungfux/rqs/wiki/Repository-structure)
 * Database structure
 * Howto
     + [How to build the project](https://github.com/kungfux/rqs/wiki/How-to-build-the-project)
