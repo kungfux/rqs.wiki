@@ -109,3 +109,42 @@ Search keywords can be separated by comma or semicolon. In this case found requi
 
 There are examples of search keywords:
 
+![search examples](https://cloud.githubusercontent.com/assets/10548881/8940081/a32b0bb2-3570-11e5-8048-6026704fd131.png)
+
+When keyword is specified you need to press Enter or click “Search” to perform searching.
+
+There is one more option in search criteria called “Limit search results”. If this option is enabled RQS will break searching in case more than 100 requirements are found[3]. Turn this option off if you really need to found all requirements. But the best way is to leave this option enabled, specify more clear search keywords and repeat searching in case more than 100 requirements are found.
+
+Once you pressed the “Search” button it will be renamed to “Cancel” button. This means that you can stop searching. Note that search results will not be shown in such case.
+
+### Search history
+
+You can access to search history using drop down list of search text box with mouse or using hot­key 'Ctrl+Space'. Highlight needed record and press 'Enter' to repeat searching or select record by mouse and press 'Search'.
+
+History is saved when you are closing application and limited by 30 records.
+
+## Setup
+
+Setup frame is used for changing default program parameters and consist of the blocks. Each block is used for controlling one of the program option.
+
+Note that all changes of the parameters are applies immediately once you changes they. But permanent saving performs during closing RQS.
+
+Following blocks are available:
+
+* Location of the .xls files
+
+Value of the parameter is displayed after “Current location” text and indicate the directory where Excel files with requirements are be stored. Value can changed using “Change location” hyperlink.
+
+![location of excel files](https://cloud.githubusercontent.com/assets/10548881/8934365/f7cc3ffe-354f-11e5-85f9-067557864078.jpg)
+
+* Results limit
+
+Value of the parameter controls the maximum number of search results and used together with “Limit search results” check box. Value can be changed by input new number.
+
+![result limit](https://cloud.githubusercontent.com/assets/10548881/8934366/f7e84366-354f-11e5-8b2c-6048dded50c9.jpg)
+
+* Table colors
+
+Values of the parameter controls the colors of even and odd lines in the results grid for better reading. Values can be changed by selecting needed colors from the lists.
+
+![table colors](https://cloud.githubusercontent.com/assets/10548881/8934367/f7fd7d12-354f-11e5-82d6-bc4b7fbd0a81.jpg)
