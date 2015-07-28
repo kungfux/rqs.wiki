@@ -7,5 +7,5 @@
 * Repository structure
 * Database structure
 * Howto
-    + Build the program
+    + [How to build the project](https://github.com/kungfux/rqs/wiki/How-to-build-the-project)
     + Prepare database
