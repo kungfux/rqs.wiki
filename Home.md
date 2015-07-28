@@ -10,4 +10,4 @@
     + [How to build the project](https://github.com/kungfux/rqs/wiki/How-to-build-the-project)
     + [How to prepare database](https://github.com/kungfux/rqs/wiki/How-to-prepare-database)
 * End-User Manuals
-    + RQS Draft User Manual
+    + [https://github.com/kungfux/rqs/wiki/RQS-Draft-User-Manual](RQS Draft User Manual)
