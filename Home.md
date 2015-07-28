@@ -8,4 +8,4 @@
 * Database structure
 * Howto
     + [How to build the project](https://github.com/kungfux/rqs/wiki/How-to-build-the-project)
-    + Prepare database
+    + [How to prepare database](https://github.com/kungfux/rqs/wiki/How-to-prepare-database)
