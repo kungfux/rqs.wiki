@@ -10,7 +10,7 @@
 
 2) Switch to appropriate branch if needed by typing in the command line
 
-   `git checkout webqa`
+   `git checkout master`
 
 3) Open the project in MS Visual Studio by double click on project file WebQA/WebQA.csproj
 
