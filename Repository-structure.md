@@ -4,6 +4,8 @@ There are next branches available:
 
 * master 
 
+This branch contain stable releases of actual implementation.
+
 * gui 
 
 This branch contain GUI Desktop App (RQS) which is out-of-date.
