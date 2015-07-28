@@ -16,17 +16,29 @@ For additional information please contact author directly.
 
 ## Table of contents
 1 Introduction
+
 1.1 License
+
 1.2 Features
+
 2 Installation
+
 2.1 Requirements
+
 2.2 Permissions
+
 2.3 Build from source code
+
 3 User interface and logic
+
 3.1 Main window
+
 3.2 Search requirements
+
 3.3 Search history
+
 3.4 Setup
+
 4 Appendix
 
 ### Introduction
