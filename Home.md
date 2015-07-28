@@ -3,7 +3,7 @@
 ## Contents
 
 * [General information](https://github.com/kungfux/rqs/wiki/General-Information)
-* Implementations
+* [Implementations](https://github.com/kungfux/rqs/wiki/Implementations)
 * Repository structure
 * Database structure
 * Howto
