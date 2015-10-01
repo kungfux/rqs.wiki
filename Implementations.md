@@ -18,3 +18,9 @@ This program is web server actually. It contains two parts:
 
 ![Running the server](https://cloud.githubusercontent.com/assets/10548881/8934372/fe5c8f72-354f-11e5-8b64-db993c200d33.png)
 ![Web UI](https://cloud.githubusercontent.com/assets/10548881/8934373/fe5fb9fe-354f-11e5-9a4f-2fcea1232450.png)
+
+**3. Third implementation (which is in progress) is called "Fuse"**
+
+This implementation is GUI app which provides all services together: system maintenance and administration, web server, api and so on.
+
+![Fuse Development Strategy](https://cloud.githubusercontent.com/assets/10548881/10223804/9ca402fa-6863-11e5-8309-b488be0fd280.png)
