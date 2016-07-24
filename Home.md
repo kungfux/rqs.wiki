@@ -1,6 +1,6 @@
 ## Contents
 
-* [General information](https://github.com/kungfux/rqs/wiki/General-Information)
+* [Project history](https://github.com/kungfux/rqs/wiki/Project-history)
 * Implementations
     + [RQS](https://github.com/kungfux/rqs/wiki/RQS)
     + [WebQA](https://github.com/kungfux/rqs/wiki/WebQA)
