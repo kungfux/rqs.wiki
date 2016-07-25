@@ -5,7 +5,7 @@
     + [RQS](https://github.com/kungfux/rqs/wiki/RQS)
     + [WebQA](https://github.com/kungfux/rqs/wiki/WebQA)
     + [FUSE](https://github.com/kungfux/rqs/wiki/FUSE)
-* [Repository structure](https://github.com/kungfux/rqs/wiki/Repository-structure)
+* [Repository branches](https://github.com/kungfux/rqs/wiki/Repository-branches)
 * Database structure
 * Howto
     + [How to build the project](https://github.com/kungfux/rqs/wiki/How-to-build-the-project)
