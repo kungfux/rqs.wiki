@@ -12,3 +12,7 @@
         + [HowTo: Create database](https://github.com/kungfux/rqs/wiki/How-to-prepare-database)
     + FUSE
         + [Introduction](https://github.com/kungfux/rqs/wiki/FUSE)
+* Contribution
+    + [Understanding FUSE project structure](https://github.com/kungfux/rqs/wiki/Fuse-project-structure)
+    + [Configurations to be supported](https://github.com/kungfux/rqs/wiki/Configurations-to-be-supported)
+    + Contribution rules
