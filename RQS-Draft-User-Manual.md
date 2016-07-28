@@ -1,5 +1,3 @@
-## RQS Draft User Manual
-
 > Originally released on June 12, 2013 (3rd edition)
 
 ### Document information
