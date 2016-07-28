@@ -1,14 +1,14 @@
-## Contents
+# Table of Contents
 
 * [Project history](https://github.com/kungfux/rqs/wiki/Project-history)
-* Implementations
-    + [RQS](https://github.com/kungfux/rqs/wiki/RQS)
-    + [WebQA](https://github.com/kungfux/rqs/wiki/WebQA)
-    + [FUSE](https://github.com/kungfux/rqs/wiki/FUSE)
 * [Repository branches](https://github.com/kungfux/rqs/wiki/Repository-branches)
-* Database structure
-* Howto
-    + [How to build the project](https://github.com/kungfux/rqs/wiki/How-to-build-the-project)
-    + [How to prepare database](https://github.com/kungfux/rqs/wiki/How-to-prepare-database)
-* End-User Manuals
-    + [RQS Draft User Manual](https://github.com/kungfux/rqs/wiki/RQS-Draft-User-Manual)
+* Documentation
+    + RQS
+        + [Introduction](https://github.com/kungfux/rqs/wiki/RQS)
+        + [Draft User Manual](https://github.com/kungfux/rqs/wiki/RQS-Draft-User-Manual)
+    + WebQA
+        + [Introduction](https://github.com/kungfux/rqs/wiki/WebQA)
+        + [HowTo: Build the Project](https://github.com/kungfux/rqs/wiki/How-to-build-the-project)
+        + [HowTo: Create database](https://github.com/kungfux/rqs/wiki/How-to-prepare-database)
+    + FUSE
+        + [Introduction](https://github.com/kungfux/rqs/wiki/FUSE)
