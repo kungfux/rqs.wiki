@@ -1,7 +1,3 @@
-## How to build the project
-
-### How to build "WebQA" implementation
-
 1) Clone git repository by typing in the command line
 
    `git clone https://github.com/kungfux/rqs`
