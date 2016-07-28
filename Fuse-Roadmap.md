@@ -10,4 +10,4 @@
 * Provide better front-end but save user experience _(no page reload, partial update using AJAX)_
 * Provide smarter file parser _(support both .xls and .xlsx)_
 
-All tasks in details can be found [here](https://drive.google.com/open?id=1DBcd32nWvca_LaYrUhHiPUur199k6-z3bMWlvF_CptY)
+All tasks in details can be found on [Google Docs](https://docs.google.com/document/d/1NKCQJCYP2JeL6Er-uXUDrj7D46OQ_mt5QRJX_oNOAqo/edit?usp=sharing)
