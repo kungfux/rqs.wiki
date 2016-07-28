@@ -1,5 +1,3 @@
-# Repository branches
-
 Following branches are permanent and might restrict direct updating:
 
 * `master `- contains stable actual version that could be used for production
