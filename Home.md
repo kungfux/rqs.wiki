@@ -17,3 +17,5 @@
             + [Configurations to be supported](https://github.com/kungfux/rqs/wiki/Configurations-to-be-supported)
             + [Contribution rules](https://github.com/kungfux/rqs/wiki/Contribution-rules)
             + [Roadmap](https://github.com/kungfux/rqs/wiki/Fuse-Roadmap)
+    + jRQS
+        + [Introduction](https://github.com/kungfux/rqs/wiki/Introduction-of-jRQS)
